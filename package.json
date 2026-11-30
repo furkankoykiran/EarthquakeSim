@@ -22,7 +22,7 @@
   "license": "MIT",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build && node scripts/verify-build.js",
+    "build": "node scripts/build.mjs && node scripts/verify-build.js",
     "verify": "node scripts/verify-build.js",
     "preview": "vite preview --host"
   },
